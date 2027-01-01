@@ -10,7 +10,6 @@ Made by [Hasvi Muriki](https://hasvimuriki.com).
 - Take an eight-question quiz. Some questions ask why, some ask what you'd do, and some ask you to put a pin in the globe.
 - Show all 8,035 records and search them by type and country.
 - Watch the years play from 1998 to 2026.
-- Switch between English, Hindi and Telugu. The 64 stories are only in English so far.
 
 ## Run it on your computer
 
@@ -29,7 +28,7 @@ Then open http://localhost:8000.
 | `index.html` | The page and its styling |
 | `globe.js` | The 3D globe, the pins and the animations |
 | `app.js` | The blackboard, the quiz and the search |
-| `text.js` | Buttons and general text in all three languages |
+| `text.js` | Buttons and general text |
 | `stories.json` | The 64 stories and their quiz answers |
 | `disasters.csv` | All 8,035 records |
 | `world.json` | Country shapes |
