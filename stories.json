@@ -1,0 +1,784 @@
+[
+{
+"q": "Its winds had weakened by landfall. Why was it still so deadly?",
+"what": "Mitch crept over Central America for days and dropped enormous amounts of rain on Honduras and Nicaragua.",
+"why": "The rain did the killing. Bare hillsides gave way, rivers rose, and the side of Casita volcano in Nicaragua slid down and buried whole villages.",
+"safe": "A slow, weak storm can be worse than a fast, strong one. Rain warnings matter as much as wind warnings.",
+"label": "Mitch",
+"opts": [
+"Days of rain made hillsides collapse",
+"A huge wave from the sea",
+"The wind blew houses down"
+]
+},
+{
+"q": "Why did so many new apartment blocks fall?",
+"what": "A magnitude 7.6 earthquake struck at 3 in the morning, when most people were asleep.",
+"why": "Many blocks had been built quickly with weak concrete and too little steel. Similar buildings done properly nearby stayed up.",
+"safe": "Turkey tightened its building code after this. In 2023 it turned out that many owners and builders had still been ignoring it.",
+"label": "İzmit",
+"cmp": 46,
+"opts": [
+"Weak concrete and too little steel",
+"They were too tall for the city",
+"They were built beside the sea"
+]
+},
+{
+"q": "Why was this storm so much deadlier than Fani, 20 years later?",
+"what": "A cyclone with winds around 250 km/h hit the coast of Odisha and pushed the sea far inland.",
+"why": "Warnings didn't reach many villages, and there were only a few strong shelters. Most people had nowhere to go when the sea came in.",
+"safe": "Odisha built hundreds of shelters afterwards and trained volunteers in the villages. When Cyclone Fani came in 2019, those shelters were full of people.",
+"label": "Odisha",
+"cmp": 38,
+"opts": [
+"Few warnings and few shelters",
+"It hit at night",
+"The wind was twice as strong"
+]
+},
+{
+"q": "Why were the towns right in the path?",
+"what": "Days of heavy rain sent mud and boulders down the mountains onto the coast. Estimates run from 10,000 to 30,000 deaths.",
+"why": "The flat land on this coast was made by older mudslides. It looked like a good place to build, so towns grew exactly where the next one would land.",
+"safe": "The towns were rebuilt with channels and small dams in the mountains to catch the next slide. Many families moved back to the same streets.",
+"label": "Vargas",
+"opts": [
+"They were built on old mudslides",
+"A dam broke above them",
+"The sea rose at the same time"
+]
+},
+{
+"q": "Why did the water stay for weeks?",
+"what": "Weeks of rain, then Cyclone Eline, flooded the Limpopo and other rivers. People waited on roofs and in trees.",
+"why": "Rivers from several countries all drain through Mozambique, so rain that fell far away arrived there later.",
+"safe": "Countries that share a river need to share warnings.",
+"label": "Mozambique",
+"opts": [
+"Rain from other countries arrived later",
+"The sea froze the river mouths",
+"People blocked the rivers"
+]
+},
+{
+"q": "Why did old stone houses do so badly?",
+"what": "A magnitude 7.6 earthquake hit Gujarat on Republic Day morning and was felt across much of India.",
+"why": "Thick walls of loose stone and weak mortar are heavy and have nothing tying them together, so they burst apart when shaken.",
+"safe": "Gujarat rebuilt with bands of steel and concrete around the walls. Simple ties hold a house together.",
+"label": "Bhuj",
+"opts": [
+"Nothing tied the heavy stones together",
+"Stone catches fire easily",
+"They stood on the coast"
+]
+},
+{
+"q": "Why did heat kill so many in rich countries?",
+"what": "The hottest European summer in centuries. France was hit hardest, with nearly 15,000 deaths.",
+"why": "Many who died were old and lived alone in hot flats, in August, when families and doctors were on holiday. Nights stayed hot, so bodies never recovered.",
+"safe": "France started heat alerts and phone checks on older people. Checking on a neighbour saves lives.",
+"label": "Europe",
+"cmp": 61,
+"opts": [
+"Older people were alone in hot flats",
+"The power went off everywhere",
+"People drank sea water"
+]
+},
+{
+"q": "Why did it spread so fast?",
+"what": "One of the largest fires in California's history burned across San Diego County.",
+"why": "A lost hunter's signal fire met dry brush and the hot, fast Santa Ana winds.",
+"safe": "California now cuts power and bans campfires on days when the Santa Ana winds are strong.",
+"label": "Cedar Fire",
+"opts": [
+"Hot, dry winds pushed it",
+"Lightning struck every hour",
+"The firefighters were on strike"
+]
+},
+{
+"q": "The quake wasn't huge. Why did most of the city fall?",
+"what": "A magnitude 6.6 earthquake struck Bam before dawn and destroyed most of the city, including its ancient mud-brick citadel.",
+"why": "Many homes were sun-dried mud brick with heavy roofs. They crumbled into dust and left no pockets of air for people trapped inside.",
+"safe": "Mud brick can be made much safer with a light roof, thinner walls and plastic or cane mesh around the outside. It costs little.",
+"label": "Bam",
+"opts": [
+"Homes were made of mud brick",
+"The ground turned to water",
+"A second city fell on it"
+]
+},
+{
+"q": "Hours passed before the wave reached India. Why was nobody warned?",
+"what": "A magnitude 9.1 earthquake off Sumatra lifted the seabed and sent waves across the Indian Ocean to 14 countries, including Indonesia, Sri Lanka, India and Thailand.",
+"why": "There was no tsunami warning system in the Indian Ocean. In many places the sea pulled back first, and people walked out to look.",
+"safe": "If the sea suddenly pulls back or the ground shakes for a long time, run uphill. On Simeulue island, people knew this from an old story, and almost everyone lived.",
+"label": "Indian Ocean",
+"cmp": 23,
+"opts": [
+"There was no warning system in that ocean",
+"The wave was invisible",
+"Phones hadn't been invented"
+]
+},
+{
+"q": "Why couldn't the water drain away?",
+"what": "Mumbai got 944 mm of rain in a single day, more than many cities get in a year.",
+"why": "The drains were old and small, the Mithi river had been squeezed by buildings and rubbish, and high tide blocked the way to the sea.",
+"safe": "Rivers and wetlands are a city's drains. Building over them moves the water into homes.",
+"label": "Mumbai",
+"opts": [
+"Drains and rivers had been squeezed",
+"The sea dried up",
+"It rained for three months"
+]
+},
+{
+"q": "Why did New Orleans flood after the storm had passed?",
+"what": "Katrina hit the Gulf Coast, and about 80% of New Orleans went underwater.",
+"why": "Much of the city is below sea level, and the walls holding back the water failed because of design mistakes. Many people without cars couldn't leave.",
+"safe": "A wall can make people feel safe when they aren't. Evacuation plans need buses for people who don't own a car.",
+"label": "Katrina",
+"opts": [
+"The flood walls broke",
+"A second storm came",
+"A dam was opened on purpose"
+]
+},
+{
+"q": "Why were so many of the victims children?",
+"what": "A magnitude 7.6 earthquake hit the mountains on a Saturday morning. Some counts go above 86,000 deaths.",
+"why": "It was a school day, and thousands of schools collapsed. Landslides then blocked the roads, so help came slowly.",
+"safe": "The new schools were built to earthquake standards. Pakistan also began teaching children what to do when the ground shakes.",
+"label": "Kashmir",
+"opts": [
+"It was a school day and schools fell",
+"Children were at a festival",
+"Children were playing by the sea"
+]
+},
+{
+"q": "Why did the mountain fall on a sunny day?",
+"what": "A mountainside on Leyte island buried a village and its full primary school in minutes.",
+"why": "Ten days of heavy rain had already soaked deep into cracked rock. It let go after the rain had stopped.",
+"safe": "A slope can still fail days after the rain ends.",
+"label": "Guinsaugon",
+"opts": [
+"Rain had soaked in for days before",
+"A plane crashed into it",
+"A volcano erupted"
+]
+},
+{
+"q": "A similar storm in 1991 killed about 138,000. Why were there far fewer deaths this time?",
+"what": "Sidr hit Bangladesh with winds of around 215 to 260 km/h and a high storm surge. Some estimates of the deaths are much higher.",
+"why": "By 2007 there were thousands of shelters, and volunteers with megaphones and bicycles warned the villages. The Sundarbans mangrove forest also slowed the surge.",
+"safe": "Bangladesh now has tens of thousands of trained volunteers, about half of them women, who go from door to door before a storm.",
+"label": "Sidr",
+"opts": [
+"Shelters and volunteers with warnings",
+"The storm missed the country",
+"Nobody lived there any more"
+]
+},
+{
+"q": "Why did it kill so many people?",
+"what": "Nargis pushed a wall of seawater up to 40 km inland across the flat Irrawaddy delta.",
+"why": "Warnings were weak, there were almost no shelters, and many mangroves had been cut down. The military government then held up foreign aid for weeks.",
+"safe": "Myanmar has since built shelters in the delta and improved its forecasts. In 1991 Bangladesh had a similar disaster and learned the same way.",
+"label": "Nargis",
+"opts": [
+"No shelters, weak warnings, blocked aid",
+"It lasted a whole month",
+"It hit three countries at once"
+]
+},
+{
+"q": "Why did schools fall when buildings next to them stood?",
+"what": "A magnitude 7.9 earthquake hit mountain towns on a Monday afternoon.",
+"why": "Thousands of children died in school buildings that were badly built. Landslides also buried towns and dammed rivers.",
+"safe": "Rebuilt schools had to meet higher standards. Parents who asked who was to blame for the old ones were often silenced.",
+"label": "Sichuan",
+"opts": [
+"The schools had been built badly",
+"The schools were older than the town",
+"The schools were on the river"
+]
+},
+{
+"q": "Why did people who stayed at home die?",
+"what": "Hundreds of fires burned across Victoria on a day that reached 46°C.",
+"why": "Wind changed direction and turned the side of the fire into a huge new front. Many people waited too long to decide, and then the roads were cut off.",
+"safe": "Victoria changed its advice. On the worst days people are now told to leave the evening before, and not to stay and defend their homes.",
+"label": "Black Saturday",
+"opts": [
+"They waited too long to leave",
+"They left too early",
+"They hid in swimming pools"
+]
+},
+{
+"q": "Chile had a quake 500 times stronger that year and lost about 500 people. Why was Haiti so different?",
+"what": "A magnitude 7.0 earthquake struck right beside the crowded capital, Port-au-Prince. The number of deaths is disputed, from about 100,000 to 316,000.",
+"why": "Haiti had no working building code, and many homes were heavy, weak concrete. Chile had enforced strict rules for decades.",
+"safe": "Rebuilding was slow and much of the promised aid never reached Haitian groups. Many homes still don't follow any code.",
+"label": "Haiti",
+"opts": [
+"Weak buildings and no enforced code",
+"Haiti's quake lasted an hour",
+"A volcano erupted as well"
+]
+},
+{
+"q": "Why was the air dangerous too?",
+"what": "Weeks of record heat in western Russia, with temperatures near 40°C in Moscow.",
+"why": "A block of high pressure trapped hot air in place. Dried peat bogs caught fire and filled Moscow with smoke.",
+"safe": "Moscow now opens air-conditioned rooms during heatwaves, and some of the drained peat land has been flooded again so it can't burn.",
+"label": "Russia",
+"opts": [
+"Burning peat filled it with smoke",
+"A factory exploded",
+"A volcano was erupting nearby"
+]
+},
+{
+"q": "How did one flood reach a fifth of the country?",
+"what": "Extreme monsoon rain in the north sent a flood down the Indus for weeks and affected about 20 million people.",
+"why": "Forests upstream had been cut, and banks built to hold the river in broke one after another. Villages stood on the old floodplain.",
+"safe": "Some places now leave land beside rivers empty on purpose so floods have somewhere to go. Pakistan flooded again in 2022.",
+"label": "Indus",
+"cmp": 44,
+"opts": [
+"Water moved down the Indus for weeks",
+"The sea covered the country",
+"It snowed in July"
+]
+},
+{
+"q": "What made the water arrive as mud?",
+"what": "Heavy rain at midnight sent mud and rock through the middle of the town.",
+"why": "Decades of logging and digging had loosened the slopes, and loose debris had piled up behind small dams that burst.",
+"safe": "Zhouqu was rebuilt with wide drainage channels, and some families were moved to safer land.",
+"label": "Zhouqu",
+"opts": [
+"Loose soil from logging and digging",
+"Someone mixed the river",
+"A volcano poured out mud"
+]
+},
+{
+"q": "Kenya and Ethiopia had the same drought. Why was the famine in Somalia?",
+"what": "Rains failed twice in a row. About 258,000 people died in Somalia, and around half were children under five.",
+"why": "War blocked food aid, and prices shot up. Warnings had gone out months before, but most of the money came after the famine was declared.",
+"safe": "In 2017 and 2022 the rains failed again. Aid arrived earlier both times and far fewer people died.",
+"label": "Somalia",
+"cmp": 45,
+"opts": [
+"War stopped food aid getting in",
+"Somalia had the least rain on Earth",
+"Somalia had no farms"
+]
+},
+{
+"q": "Japan was the best prepared country in the world. What went wrong?",
+"what": "A magnitude 9.1 earthquake sent waves up to 40 metres high over the coast and led to a nuclear accident at Fukushima.",
+"why": "The buildings mostly survived the shaking. The waves were higher than the sea walls and the hazard maps had planned for, so some people felt safe and stayed.",
+"safe": "In Kamaishi, schoolchildren had practised running uphill and not trusting the map. Nearly 3,000 of them survived.",
+"label": "Tōhoku",
+"cmp": 9,
+"opts": [
+"The waves were higher than planned for",
+"Nobody had ever practised",
+"The buildings all fell first"
+]
+},
+{
+"q": "Why were so many people there?",
+"what": "Early, extreme rain and a burst glacial lake sent water and boulders through the temple town of Kedarnath.",
+"why": "It was the height of the pilgrimage season. Hotels and roads had been built right along the river, and the monsoon came weeks early.",
+"safe": "Mountain towns need limits on building by rivers, and alarms on glacial lakes.",
+"label": "Kedarnath",
+"opts": [
+"It was the height of the pilgrimage",
+"A cricket match was on",
+"People were hiding from a war"
+]
+},
+{
+"q": "People were warned. Why did so many still die?",
+"what": "One of the strongest storms ever to reach land hit Leyte and Samar with winds over 300 km/h.",
+"why": "Many people didn't know what \"storm surge\" meant. Some sheltered in buildings by the sea, and the water came up to the second floor.",
+"safe": "After Haiyan, forecasters in the Philippines began giving the expected height of the water in metres, with maps of the areas it could reach.",
+"label": "Haiyan",
+"opts": [
+"They didn't know what a storm surge was",
+"The warning came a week late",
+"They were told it was cancelled"
+]
+},
+{
+"q": "Why were rescuers caught too?",
+"what": "A hillside buried the village of Abi Barik. Estimates range from 350 to 2,700 deaths.",
+"why": "People came to dig out their neighbours, and a second slide hit them.",
+"safe": "After a landslide, the slope above is still dangerous.",
+"label": "Badakhshan",
+"opts": [
+"A second slide hit them",
+"They got lost in fog",
+"The rescue road collapsed"
+]
+},
+{
+"q": "Why did schools with simple repairs survive?",
+"what": "A magnitude 7.8 earthquake shook Kathmandu, flattened mountain villages and set off an avalanche at Everest Base Camp.",
+"why": "Most deaths were in brick and stone houses with no steel. Schools that had been strengthened cheaply in Kathmandu stayed standing.",
+"safe": "Fixing an old building costs far less than rebuilding it.",
+"label": "Gorkha",
+"opts": [
+"They'd been strengthened cheaply",
+"They were empty and light",
+"They were built on rubber"
+]
+},
+{
+"q": "Who is most at risk in extreme heat?",
+"what": "Temperatures passed 45°C for days. Telangana and Andhra Pradesh had most of the deaths.",
+"why": "Many who died worked outside or had no home. They couldn't stop work, and the monsoon was late.",
+"safe": "Ahmedabad began a heat plan in 2013 with water points, cool rooms and changed work hours, and other cities copied it.",
+"label": "Telangana",
+"opts": [
+"People who work outside or have no home",
+"People who swim",
+"People in tall offices"
+]
+},
+{
+"q": "Why did people die in their cars?",
+"what": "A fire in central Portugal during a heatwave. With the October fires, more than 100 people died in Portugal that year.",
+"why": "Many were caught on a forest road while trying to escape. Planted eucalyptus trees burned fast right up to the tarmac.",
+"safe": "Escape roads need wide cleared edges.",
+"label": "Pedrógão",
+"opts": [
+"They were trapped on a forest road",
+"The cars were electric",
+"They drove into a river"
+]
+},
+{
+"q": "Why was anyone living there?",
+"what": "After three days of rain, part of Sugar Loaf mountain slid onto homes at dawn. The figure counts dead and missing people.",
+"why": "The city had run out of flat land, so families built on steep slopes and cut the forest for space and firewood.",
+"safe": "The government offered some families homes outside the city, but many went back because the new ones were too far from work.",
+"label": "Freetown",
+"opts": [
+"There was no flat land left",
+"They were miners",
+"The hill was sacred"
+]
+},
+{
+"q": "The first count was 64. Why did it grow to 2,975?",
+"what": "Maria crossed Puerto Rico as a strong Category 4 hurricane and broke the power grid.",
+"why": "Most people died in the months afterwards. Without electricity there were no dialysis machines, no cold insulin and no clean water.",
+"safe": "Some clinics on the island have put in solar panels and batteries since then, so they can keep machines and fridges running.",
+"label": "Maria",
+"opts": [
+"People died later without power",
+"Someone lost the first list",
+"A second hurricane came"
+]
+},
+{
+"q": "The sea was next to them. Why couldn't they reach it?",
+"what": "Fire swept through the seaside town of Mati, near Athens, in under two hours.",
+"why": "Streets were narrow, fences blocked the way to the beach, and there was no evacuation order.",
+"safe": "Know two ways out before you need one.",
+"label": "Mati",
+"opts": [
+"Fences and narrow streets blocked them",
+"The sea was on fire",
+"The beach was too far"
+]
+},
+{
+"q": "Why did the rivers rise so suddenly?",
+"what": "Kerala had its worst flood in nearly a century. Over a million people went to relief camps.",
+"why": "Reservoirs were already full when the heaviest rain came, so dozens of dams had to open their gates at almost the same time.",
+"safe": "Fishermen brought their own boats and rescued tens of thousands. Local people are always the first rescuers.",
+"label": "Kerala",
+"opts": [
+"Full dams all opened at once",
+"The sea flowed inland",
+"A glacier melted"
+]
+},
+{
+"q": "How can solid ground flow like water?",
+"what": "A magnitude 7.5 earthquake hit Sulawesi, and a tsunami reached Palu within minutes.",
+"why": "Shaking turned wet, sandy soil into liquid, and neighbourhoods slid away with their houses. The narrow bay made the wave taller.",
+"safe": "Palu now has a map of zones where nobody is allowed to rebuild.",
+"label": "Palu",
+"opts": [
+"Shaking turned wet soil into liquid",
+"The ground was made of ice",
+"A river ran underneath"
+]
+},
+{
+"q": "How did a whole town burn in a morning?",
+"what": "The town of Paradise, California, was almost completely destroyed.",
+"why": "An old power line sparked in dry, windy weather. The town had few roads out, and they jammed.",
+"safe": "Power companies now switch lines off on dangerous days.",
+"label": "Paradise",
+"opts": [
+"Few roads out, wind and a power line",
+"Every house had a fireplace",
+"The fire brigade was closed"
+]
+},
+{
+"q": "There was no earthquake. Why was there a tsunami?",
+"what": "Part of the volcano slid into the sea at night, and waves hit Java and Sumatra. Some people were at a beach concert.",
+"why": "The warning system listened for earthquakes, and this wave was made by a landslide.",
+"safe": "Indonesia has since added instruments that watch the sea level near the volcano.",
+"label": "Krakatau",
+"opts": [
+"Part of the volcano slid into the sea",
+"A whale moved the water",
+"A ship exploded"
+]
+},
+{
+"q": "Why did a flood look like an inland sea?",
+"what": "Idai hit the city of Beira, then stalled and flooded huge areas of Mozambique, Zimbabwe and Malawi.",
+"why": "It hit the coast, looped back and dropped rain over the same low land for days. Roads to the city were cut.",
+"safe": "Warnings did go out, but many people had no way to leave.",
+"label": "Idai",
+"opts": [
+"The storm stalled and kept raining",
+"A lake was already there",
+"The tide never went out"
+]
+},
+{
+"q": "Same coast as 1999, similar strength. Why did so few people die?",
+"what": "Fani hit Odisha as a very strong cyclone.",
+"why": "More than a million people were moved in about two days. The state sent millions of text messages, used volunteers and sirens, and opened cyclone shelters.",
+"safe": "Read the 1999 story next. The storm was similar, and the difference is 20 years of building shelters and practising.",
+"label": "Fani",
+"cmp": 2,
+"opts": [
+"A million people were moved in time",
+"The storm turned away",
+"Nobody lived there any more"
+]
+},
+{
+"q": "What made this fire season so long?",
+"what": "Fires burned from mid 2019 to early 2020. Smoke is thought to have caused hundreds more deaths.",
+"why": "It was Australia's hottest and driest year on record, so forests that rarely burn caught fire.",
+"safe": "Aboriginal communities have used small, cool fires for thousands of years to stop big ones.",
+"label": "Black Summer",
+"opts": [
+"The hottest, driest year on record",
+"Too many campers",
+"The rain put out the wrong fires"
+]
+},
+{
+"q": "Why was a cool place hit so hard?",
+"what": "Lytton in Canada reached 49.6°C, and most of the village burned down the next day. Deaths were in Canada and the USA.",
+"why": "Most homes had no air conditioning, because they had never needed it. A dome of high pressure trapped the heat for days.",
+"safe": "British Columbia now sends heat alerts to phones and gives free air conditioners to some people at high risk.",
+"label": "Lytton",
+"opts": [
+"Few homes had air conditioning",
+"It's on the equator",
+"A volcano warmed the air"
+]
+},
+{
+"q": "Forecasters saw it coming. Why did people die?",
+"what": "Record rain turned small rivers in Germany and Belgium into torrents overnight.",
+"why": "Forecasts were good, but the warnings to local people were late or unclear. Some sirens never sounded, and people drowned in basements.",
+"safe": "A forecast has to reach every bedroom, in words that say what to do.",
+"label": "Ahr",
+"cmp": 54,
+"opts": [
+"Warnings didn't reach people clearly",
+"The forecast was wrong",
+"Everyone was on holiday"
+]
+},
+{
+"q": "It was the biggest blast in over a century. Why did so few people die?",
+"what": "An underwater volcano sent ash about 57 km high and tsunami waves around the Pacific.",
+"why": "People in Tonga had practised, and they ran inland when they heard the boom. Not many people lived close by.",
+"safe": "Tonga had held tsunami drills in schools and villages, so people already knew which way to run.",
+"label": "Hunga Tonga",
+"opts": [
+"People had practised running inland",
+"The wave went the other way",
+"The island was empty"
+]
+},
+{
+"q": "Why does this keep happening in Europe?",
+"what": "Researchers estimate more than 60,000 heat deaths across Europe. Estimates vary with the method.",
+"why": "Europe is warming about twice as fast as the world average, and many homes are built to keep heat in.",
+"safe": "Paris and Barcelona have mapped libraries, parks and schools where anyone can go to cool down.",
+"label": "Spain",
+"opts": [
+"Europe is warming faster than most places",
+"The Sun is closer to Europe",
+"The sea has dried up"
+]
+},
+{
+"q": "Why was a third of the country affected?",
+"what": "Extreme monsoon rain and flash floods reached about 33 million people.",
+"why": "Sindh had several times its normal August rain, and the flat land drains slowly. Scientists found that climate change made the heaviest rain worse.",
+"safe": "Pakistan produces less than 1% of the world's greenhouse gases. The people hit hardest often did the least to cause it.",
+"label": "Sindh",
+"cmp": 20,
+"opts": [
+"Record rain on flat, slow-draining land",
+"A dam was bombed",
+"The Himalayas moved"
+]
+},
+{
+"q": "Famine was predicted. What stopped it?",
+"what": "Five rainy seasons in a row failed. An estimated 43,000 people died in Somalia in 2022.",
+"why": "Crops and animals died. Food prices also jumped because of the war in Ukraine.",
+"safe": "Forecasters had warned about this drought early on. Sending help at the start is cheaper than a rescue at the end.",
+"label": "Horn of Africa",
+"cmp": 22,
+"opts": [
+"Aid grew quickly just in time",
+"It rained the next day",
+"Everyone moved to Kenya"
+]
+},
+{
+"q": "Why did some towns stand while others fell?",
+"what": "Two huge earthquakes, magnitude 7.8 and 7.5, struck on the same winter day.",
+"why": "Many buildings had been given amnesties for breaking the rules. The town of Erzin had refused to allow illegal building and was reported to have no deaths.",
+"safe": "More than a hundred builders and owners were arrested in the weeks after. Erzin's mayor said he'd been pressured for years to look the other way.",
+"label": "Kahramanmaraş",
+"cmp": 1,
+"opts": [
+"Some towns had enforced building rules",
+"Some towns had no buildings",
+"Some towns were underwater"
+]
+},
+{
+"q": "Why didn't the sirens sound?",
+"what": "Fire destroyed the historic town of Lahaina on Maui in an afternoon.",
+"why": "Strong winds knocked down power lines into dry, wild grass on old plantation land. Officials didn't use the sirens, fearing people would run uphill as they would for a tsunami.",
+"safe": "If you hear a siren where you live, do you know what it means? Ask at your school or town office, because the answer is different from place to place.",
+"label": "Lahaina",
+"opts": [
+"Officials feared people would run uphill",
+"The sirens had been sold",
+"It was too windy to hear"
+]
+},
+{
+"q": "Why was help slow to arrive?",
+"what": "A magnitude 6.8 earthquake shook the High Atlas mountains late at night.",
+"why": "Villages of mud brick collapsed, and fallen rock blocked the only roads.",
+"safe": "Remote villages need their own tools, first-aid training and radios.",
+"label": "Al Haouz",
+"opts": [
+"Rocks blocked the only roads",
+"Nobody knew where Morocco was",
+"The rescuers were on strike"
+]
+},
+{
+"q": "Was it the storm, or the dams?",
+"what": "Two old dams above Derna broke at night, and the water carried whole neighbourhoods into the sea. Some counts pass 11,000 with the missing.",
+"why": "The dams hadn't been maintained for years, and an engineer had warned about them in 2022. During the storm, people were told to stay at home.",
+"safe": "Old dams need money for repairs, and warnings from engineers need answers.",
+"label": "Derna",
+"opts": [
+"Two old dams broke",
+"A ship hit the coast",
+"The river had been moved"
+]
+},
+{
+"q": "Who had the least protection?",
+"what": "Temperatures in Mecca reached about 51°C during the pilgrimage.",
+"why": "Most who died had no official permit, so they couldn't use the air-conditioned tents and buses.",
+"safe": "Saudi Arabia added shade and cooling in later years and put more effort into stopping illegal tours.",
+"label": "Mecca",
+"opts": [
+"Pilgrims without a permit",
+"Pilgrims staying in hotels",
+"People who arrived by plane"
+]
+},
+{
+"q": "Why did the river carry it so far?",
+"what": "After two days of extreme rain, slopes above Mundakkai and Chooralmala in Kerala collapsed at night. Counts differ because many people were never found.",
+"why": "The slope had failed before. Mud and boulders followed the river straight into villages built along it.",
+"safe": "Hill districts need rain gauges linked to evacuation orders.",
+"label": "Wayanad",
+"opts": [
+"Mud and boulders followed the valley",
+"The river flowed uphill",
+"A dam pushed it along"
+]
+},
+{
+"q": "Why are women and older people more affected?",
+"what": "Europe's hottest summer on record at that time. Researchers estimate about 62,700 heat deaths.",
+"why": "Bodies cool themselves less well with age, and more older women live alone.",
+"safe": "Phone someone who lives alone on a hot day.",
+"label": "Italy",
+"opts": [
+"Older bodies cool down less well",
+"Women live in hotter countries",
+"They wear warmer hats"
+]
+},
+{
+"q": "Why did people die in the mountains, far from the sea?",
+"what": "Helene landed in Florida and then sent record floods through western North Carolina.",
+"why": "Rain had already soaked the ground before the storm came. Mountains squeezed out more rain and funnelled it into narrow valleys.",
+"safe": "Hurricanes are dangerous hundreds of kilometres inland.",
+"label": "Helene",
+"opts": [
+"Mountains squeezed out more rain",
+"The sea reached the mountains",
+"A dam fell from a plane"
+]
+},
+{
+"q": "Why did streets flood where it hadn't rained?",
+"what": "A year of rain fell in hours in the hills near Valencia, and water rushed down into the towns.",
+"why": "The emergency phone alert came after 8 in the evening, when the water was already high. Many people drowned in garages and cars.",
+"safe": "Never go down to a garage to save a car.",
+"label": "Valencia",
+"cmp": 41,
+"opts": [
+"The rain fell in the hills above",
+"Pipes burst under the city",
+"The sea came in"
+]
+},
+{
+"q": "Why did fires burn in January?",
+"what": "The Palisades and Eaton fires destroyed more than 16,000 buildings. Later studies suggest smoke caused more deaths.",
+"why": "Two wet winters grew lots of plants, then months without rain dried them out, and very strong winds arrived.",
+"safe": "Wet years can make later fires worse.",
+"label": "Los Angeles",
+"opts": [
+"Months without rain after wet years",
+"It's summer there in January",
+"Fireworks at New Year"
+]
+},
+{
+"q": "Why did a tower fall 1,000 km away in Bangkok?",
+"what": "A magnitude 7.7 earthquake struck near Mandalay during Friday prayers. Some counts pass 5,000 deaths.",
+"why": "The fault runs right past big cities. Bangkok sits on soft clay, which makes slow shaking stronger for tall buildings. War in Myanmar slowed the rescue.",
+"safe": "Bangkok checked its other towers afterwards, and investigators looked at the design and steel of the one that fell.",
+"label": "Mandalay",
+"opts": [
+"Soft clay shakes tall buildings more",
+"Bangkok is on a volcano",
+"The tower was made of wood"
+]
+},
+{
+"q": "Why was there so little time?",
+"what": "The Guadalupe River rose about 8 metres in 45 minutes before dawn. Children at a summer camp were among the dead.",
+"why": "Thin soil over rock sends rain straight into the rivers. The county had discussed sirens for years and hadn't bought them.",
+"safe": "A camp beside a river needs an alarm that works while people are asleep.",
+"label": "Texas",
+"opts": [
+"The river rose 8 metres in 45 minutes",
+"The camp was underground",
+"The bridge was closed"
+]
+},
+{
+"q": "Why had people moved to the mountains?",
+"what": "Heavy rain brought a mountainside down on a village in Darfur's Marra Mountains. The number of deaths couldn't be checked fully.",
+"why": "Many families had fled there from the war. Fighting also kept rescuers away.",
+"safe": "Other villages in the same mountains are on similar slopes, and the people there still can't safely leave.",
+"label": "Tarasin",
+"opts": [
+"They were escaping a war",
+"They were looking for gold",
+"They wanted a cooler summer"
+]
+},
+{
+"q": "Why did a cyclone form where they almost never do?",
+"what": "A rare cyclone formed in the Malacca Strait and flooded Sumatra. Thailand and Malaysia were also hit.",
+"why": "People there had no memory of cyclones. Forests on the steep hills had been cleared, and logs came down with the water.",
+"safe": "Forecasters usually treat this strait as safe from cyclones. Indonesia began reviewing logging permits in the hills after the flood.",
+"label": "Senyar",
+"opts": [
+"Nobody there expected one",
+"Cyclones hit there every week",
+"The sea there is frozen"
+]
+},
+{
+"q": "Why were the hills worse than the coast?",
+"what": "Ditwah moved slowly across Sri Lanka and caused floods and hundreds of landslides, with Kandy the worst hit.",
+"why": "Steep tea-country slopes were soaked for days, and many workers' homes stood right below them.",
+"safe": "Landslide warnings need to come with a safe place to go.",
+"label": "Ditwah",
+"opts": [
+"Steep, soaked slopes gave way",
+"The wind was only in the hills",
+"The coast had been emptied"
+]
+},
+{
+"q": "It was the deadliest disaster of 2026. Why did so few people notice?",
+"what": "Western Europe had its hottest summer on record. Researchers estimate more than 50,000 deaths in European cities between May and September.",
+"why": "Heat doesn't leave ruins to film. Most people died at home or in hospital, often from heart or lung trouble, and the total only became clear when researchers compared the numbers with a normal summer.",
+"safe": "If you know someone old who lives alone, ring them on the third hot day. The body copes with one hot day much better than with several in a row.",
+"label": "Europe",
+"cmp": 6,
+"opts": [
+"Heat leaves no ruins to photograph",
+"It happened in one night",
+"Nobody lives in Europe in summer"
+]
+},
+{
+"q": "What happens when two earthquakes come together?",
+"what": "Two earthquakes, magnitude 7.2 and 7.5, hit the northern coast within a minute of each other.",
+"why": "The second one struck buildings that the first had already cracked, and people had no time to get out.",
+"safe": "After shaking stops, move away from damaged buildings at once.",
+"label": "Venezuela",
+"opts": [
+"The second hits buildings already cracked",
+"They cancel each other out",
+"The sea level drops"
+]
+},
+{
+"q": "There was a flood warning system. Why didn't it help?",
+"what": "A mass of ice and rock fell near Langtang Lirung and became a wall of debris. It destroyed the Gyirong border crossing and settlements along 72 km of river. The figure includes 43 deaths in Tibet.",
+"why": "The sensors were set up for monsoon floods, and this came from a collapsing glacier. It moved at about 50 metres a second and arrived within minutes.",
+"safe": "As glaciers melt, mountain rivers need sensors that watch the ice as well as the water.",
+"label": "Trishuli",
+"opts": [
+"It watched for monsoon floods, not ice",
+"Someone had switched it off",
+"It was in the wrong country"
+]
+}
+]
